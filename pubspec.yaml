@@ -1,0 +1,45 @@
+name: dart_client
+description: "A basic flutter starter package"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # 3rd party package start
+  http: ^1.6.0
+  uuid: ^4.5.3
+  flutter_bloc: ^9.1.1
+  pointycastle: ^4.0.0
+  archive: ^4.0.9
+  # 3rd party package end
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/_core/asset/image/
+
+  fonts:
+    - family: poppins
+      fonts:
+        - asset: lib/_core/asset/font/300_poppins_light.ttf
+          weight: 300
+        - asset: lib/_core/asset/font/400_poppins_regular.ttf
+          weight: 400
+        - asset: lib/_core/asset/font/500_poppins_medium.ttf
+          weight: 500
+        - asset: lib/_core/asset/font/600_poppins_semibold.ttf
+          weight: 600
+        - asset: lib/_core/asset/font/700_poppins_bold.ttf
+          weight: 700

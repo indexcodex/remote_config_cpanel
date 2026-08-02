@@ -1,0 +1,12 @@
+Common weight name mapping
+The numerical values 100 to 900 roughly correspond to the following common weight names
+
+100 thin
+200 extralight
+300 light
+400 regular
+500 medium
+600 semibold
+700 bold
+800 extrabold
+900 black

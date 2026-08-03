@@ -9,14 +9,15 @@ Test Cases
 8. show messenger to basic users
 9. enable messenger on android and huawei only
 10. disable netflix on all platforms
-11. enable netflix on a specific version
-12. custom facebook gating message: {"title":"Alert! Alert","content":"Facebook is not allowed at work!"}
-13. change netflix label bgColor 9400D3
-14. change netflix label textColor FFFF00
-15. change netflix label bgColor transparency 33
-16. change netflix label textColor transparency 55
-17. enter pinterest and connect to server
-18. disable pinterest then connect to server
+11. enable netflix on all platforms
+12. enable netflix on a specific version
+13. custom facebook gating message: {"title":"Alert! Alert","content":"Facebook is not allowed at work!"}
+14. change netflix label bgColor 9400D3
+15. change netflix label textColor 00FF00
+16. change netflix label bgColor transparency 33
+17. change netflix label textColor transparency 55
+18. enter pinterest and connect to server
+19. disable pinterest then connect to server
 
 Target OS
 

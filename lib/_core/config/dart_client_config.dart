@@ -8,7 +8,7 @@ class DartClientConfig {
   // ==================
   //
   /// sets the app environment to determine where the app will connect
-  final DartClientEnv env = DartClientEnv.dev;
+  final DartClientEnv env = DartClientEnv.staging;
 
   /// returns the ip address based on the given env
   ///

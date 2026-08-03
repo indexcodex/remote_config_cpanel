@@ -28,13 +28,15 @@ class FeaturePayload {
   final bool? boolean;
 
   Map<String, dynamic> toJson() {
-    return {
+    final json = <String, dynamic>{
       'string': string,
       'integer': integer,
       'decimal': decimal,
       'list': list,
       'map': map,
       'boolean': boolean,
-    };
+    }..removeWhere((key, value) => value == null);
+
+    return json;
   }
 }

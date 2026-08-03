@@ -31,7 +31,7 @@ class FeatureConfig {
     return {
       'allow': allowList,
       'target': targetOS,
-      'override': override?.toJson(),
+      if (override != null) 'override': override!.toJson(),
       'onConditionTrue': onConditionTrue.toJson(),
       'onConditionFalse': onConditionFalse.toJson(),
     };

@@ -18,10 +18,14 @@ class ConditionData {
   final FeaturePayload? payload;
 
   Map<String, dynamic> toJson() {
-    return {
+    final payloadJson = payload?.toJson();
+
+    final json = <String, dynamic>{
       'enabled': enabled,
       'visible': visible,
-      'payload': payload?.toJson(),
+      if (payloadJson != null && payloadJson.isNotEmpty) 'payload': payloadJson,
     };
+
+    return json;
   }
 }
